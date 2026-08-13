@@ -22,12 +22,19 @@ B.Tech CSE Student | Aspiring Full-Stack Developer | Data Structures & Algorithm
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
+## 📊 GitHub Stats
 
-## 📊 GitHub Stats:
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=raghav-0808&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghav-0808&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
-![Raghav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=raghav-0808\&show_icons=true\&theme=dark\&hide_border=false)
+## 🔥 GitHub Streak
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=raghav-0808\&layout=compact\&theme=dark\&hide_border=false)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=raghav-0808&theme=tokyonight&hide_border=true" />
+</p>
+
 
 ## 📌 GitHub Profile:
 
